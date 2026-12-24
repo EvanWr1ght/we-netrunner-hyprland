@@ -361,6 +361,15 @@ window.wallpaperPropertyListener = {
       currentTgHandle = p.socialtg.value;
       document.getElementById('tg-handle-val').textContent = currentTgHandle;
     }
+    if (p.bgbrightness && Number.isFinite(p.bgbrightness.value)) {
+      const b = Math.min(1.0, Math.max(0.05, p.bgbrightness.value / 100));
+      document.documentElement.style.setProperty('--bg-brightness', b.toFixed(2));
+    }
+    if (p.winopacity && Number.isFinite(p.winopacity.value)) {
+      const a = Math.min(1.0, Math.max(0.15, p.winopacity.value / 100));
+      document.documentElement.style.setProperty('--win-alpha', a.toFixed(2));
+    }
+
   },
   setPaused: function (isPaused) {
     isWallpaperPaused = Boolean(isPaused);

@@ -1,6 +1,6 @@
 {
   "title": "Arch Linux & Hyprland Interactive Desktop [NETRUNNER]",
-  "description": "Интерактивный рабочий стол в стиле Arch Linux / Hyprland с 3D ASCII-рендером кибер-ядра, fastfetch и живым системным аудио-спектроанализатором.",
+  "description": "Интерактивный рабочий стол в стиле Arch Linux / Hyprland с 3D ASCII-рендером кибер-ядра, настройкой яркости фона и прозрачности окон, fastfetch и живым системным аудио-спектроанализатором.",
   "file": "index.html",
   "type": "web",
   "preview": "bg.jpg",
@@ -30,8 +30,26 @@
         "type": "file",
         "value": ""
       },
-      "rotationspeed": {
+      "bgbrightness": {
         "order": 3,
+        "text": "Wallpaper Brightness (Яркость фона %)",
+        "type": "slider",
+        "min": 10,
+        "max": 100,
+        "value": 48,
+        "editable": true
+      },
+      "winopacity": {
+        "order": 4,
+        "text": "Window Opacity (Непрозрачность окон %)",
+        "type": "slider",
+        "min": 20,
+        "max": 100,
+        "value": 86,
+        "editable": true
+      },
+      "rotationspeed": {
+        "order": 5,
         "text": "3D Speed (Скорость 3D-рендера)",
         "type": "slider",
         "min": 0.2,
@@ -40,7 +58,7 @@
         "editable": true
       },
       "audiogain": {
-        "order": 4,
+        "order": 6,
         "text": "Audio Sensitivity (Чувствительность эквалайзера)",
         "type": "slider",
         "min": 0.5,
@@ -49,49 +67,49 @@
         "editable": true
       },
       "ws1calm": {
-        "order": 5,
+        "order": 7,
         "text": "WS1 // Реплика (Обычная)",
         "type": "textinput",
         "value": "NEURAL LINK // SYNCHRONIZED"
       },
       "ws1rage": {
-        "order": 6,
+        "order": 8,
         "text": "WS1 // Реплика (BREACH)",
         "type": "textinput",
         "value": "WARNING: BLACKWALL BREACH DETECTED!"
       },
       "fetchhost": {
-        "order": 7,
+        "order": 9,
         "text": "WS2 // Host@Nick",
         "type": "textinput",
         "value": "Netrunner@EvanWr1ght"
       },
       "fetchos": {
-        "order": 8,
+        "order": 10,
         "text": "WS2 // OS",
         "type": "textinput",
         "value": "Arch Linux x86_64"
       },
       "fetchwm": {
-        "order": 9,
+        "order": 11,
         "text": "WS2 // WM",
         "type": "textinput",
         "value": "Hyprland (Wayland)"
       },
       "fetchstack": {
-        "order": 10,
+        "order": 12,
         "text": "WS2 // Stack",
         "type": "textinput",
         "value": "Python, JS, CSS, HTML, C++, Node.js"
       },
       "socialgh": {
-        "order": 11,
+        "order": 13,
         "text": "WS2 // GitHub",
         "type": "textinput",
-        "value": "https://github.com"
+        "value": "github.com/EvanWr1ght"
       },
       "socialtg": {
-        "order": 12,
+        "order": 14,
         "text": "WS2 // Telegram",
         "type": "textinput",
         "value": "magistraaaaal.t.me"

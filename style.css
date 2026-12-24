@@ -9,6 +9,9 @@
   --danger: #ff003c;
   --radius: 10px;
   --gap: 14px;
+  --bg-brightness: 0.48;
+  --win-alpha: 0.86;
+  --win-rgb: 10, 12, 16;
 }
 
 * {
@@ -35,7 +38,9 @@ html, body {
   transform: scale(1.02);
   z-index: 0;
   transition: background-image 0.4s ease;
+  filter: brightness(var(--bg-brightness)) contrast(1.1);
 }
+
 
 #scanlines {
   position: fixed;
@@ -67,6 +72,7 @@ html, body {
   padding: 0 12px;
   z-index: 10;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  background: rgba(var(--win-rgb), var(--win-alpha));
 }
 
 .waybar-left, .waybar-right {
@@ -159,6 +165,7 @@ html, body {
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  background: rgba(var(--win-rgb), var(--win-alpha));
 }
 
 .hypr-win:hover {
