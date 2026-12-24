@@ -34,11 +34,11 @@ html, body {
   position: fixed;
   inset: 0;
   background: url('bg.jpg') center/cover no-repeat, radial-gradient(circle at 50% 50%, #0b1824 0%, #040609 100%);
-  filter: brightness(0.45) contrast(1.1);
+  filter: brightness(var(--bg-brightness)) contrast(1.1);
   transform: scale(1.02);
   z-index: 0;
   transition: background-image 0.4s ease;
-  filter: brightness(var(--bg-brightness)) contrast(1.1);
+  filter: brightness(var(--bg-brightness))) contrast(1.1);
 }
 
 
@@ -63,7 +63,7 @@ html, body {
   left: 14px;
   right: 14px;
   height: 36px;
-  background: rgba(7, 11, 15, 0.88);
+  background: rgba(var(--win-rgb), var(--win-alpha));
   border: 1px solid var(--win-border);
   border-radius: 8px;
   display: flex;
@@ -165,7 +165,7 @@ html, body {
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
-  background: rgba(var(--win-rgb), var(--win-alpha));
+  background: rgba(var(--win-rgb), var(--win-alpha)), var(--win-alpha));
 }
 
 .hypr-win:hover {

@@ -4,7 +4,11 @@
   "file": "index.html",
   "type": "web",
   "preview": "bg.jpg",
-  "tags": ["Cyberpunk", "Sci-Fi", "Technology"],
+  "tags": [
+    "Cyberpunk",
+    "Sci-Fi",
+    "Technology"
+  ],
   "general": {
     "supportsaudioprocessing": true,
     "properties": {
@@ -20,8 +24,14 @@
         "type": "combo",
         "value": "1",
         "options": [
-          { "label": "1 // 3D CyberCore", "value": "1" },
-          { "label": "2 // Fastfetch & Cava", "value": "2" }
+          {
+            "label": "1 // 3D CyberCore",
+            "value": "1"
+          },
+          {
+            "label": "2 // Fastfetch & Cava",
+            "value": "2"
+          }
         ]
       },
       "customwallpaper": {
