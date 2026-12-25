@@ -11,6 +11,8 @@
 
 > **Первоисточник:** Проект создан на базе интерактивного репозитория **[EvanWr1ght/we-archhyprland](https://github.com/EvanWr1ght/we-archhyprland)** | Связь: **[magistraaaaal.t.me](https://magistraaaaal.t.me)**.
 
+> STEAM WORKSHOP: [https://steamcommunity.com/sharedfiles/filedetails/?id=3862983442](КЛИК) 
+
 ### ✨ Фичи
 * **2 интерактивных рабочих стола (`1 / 2`)** — переключение через верхний **Waybar** или клавишами `1` и `2`.
 * **3D ASCII-рендер с Z-буфером** — вращающееся кибер-ядро в гироскопическом кольце с режимом `BREACH` по клику.
@@ -34,6 +36,8 @@
 Interactive web wallpaper for **Wallpaper Engine** styled after the **Hyprland** tiling window manager (Arch Linux) and **Cyberpunk / Netrunner** aesthetics.
 
 > **Origin / Credits:** Built upon **[EvanWr1ght/we-archhyprland](https://github.com/EvanWr1ght/we-archhyprland)** | Contact: **[magistraaaaal.t.me](https://magistraaaaal.t.me)**.
+
+> STEAM WORKSHOP: [https://steamcommunity.com/sharedfiles/filedetails/?id=3862983442](CLICK) 
 
 ### ✨ Features
 * **2 Interactive Workspaces (`1 / 2`)** — switch via the top **Waybar** or by pressing `1` and `2` keys.
